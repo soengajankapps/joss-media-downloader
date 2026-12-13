@@ -1,6 +1,6 @@
-# Joss Media Downloader — website & privacy policy
+# Joss Video and File Downloader — website & privacy policy
 
-Static site for the **Joss Media Downloader** app, hosted on GitHub Pages.
+Static site for the **Joss Video and File Downloader** app, hosted on GitHub Pages.
 
 - [Home](index.html)
 - [Privacy Policy (English)](privacy-policy.html)
